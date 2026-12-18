@@ -1,0 +1,6 @@
+Obama
+['My', 'fellow', 'citizens', ':', 'I', 'stand', 'here', 'today', 'humbled', 'by', 'the', 'task', 'before', 'us', ',', 'grateful', 'for', 'the', 'trust', 'you', 'have', 'bestowed', ',', 'mindful', 'of', 'the', 'sacrifices', 'borne', 'by', 'our', 'ancestors', '.', 'I', 'thank', 'President', 'Bush', 'for', 'his', 'service', 'to', 'our', 'nation', ',', 'as', 'well', 'as', 'the', 'generosity', 'and', 'cooperation', 'he', 'has', 'shown', 'throughout', 'this', 'transition', '.', 'Forty', '-', 'four', 'Americans', 'have', 'now', 'taken', 'the', 'presidential', 'oath', '.', 'The', 'words', 'have', 'been', 'spoken', 'during', 'rising', 'tides', 'of', 'prosperity', 'and', 'the', 'still', 'waters', 'of', 'peace', '.', 'Yet', ',', 'every', 'so', 'often', 'the', 'oath', 'is', 'taken', 'amidst', 'gathering', 'clouds', 'and', 'raging', 'storms']
+<FreqDist with 75 samples and 100 outcomes>
+[('the', 7), (',', 4), ('.', 4), ('have', 3), ('of', 3), ('and', 3), ('I', 2), ('by', 2), ('for', 2), ('our', 2)]
+<FreqDist with 28 samples and 28 outcomes>
+[('During', 1), ('Barack', 1), ("Obama's", 1), ('second', 1), ('presidential', 1), ('term,', 1), ('Accenture', 1), ('helped', 1), ('the', 1), ('US', 1)]
